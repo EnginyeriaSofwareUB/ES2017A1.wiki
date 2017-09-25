@@ -12,7 +12,7 @@ The player can collect some power-ups to improve their units or this power-ups m
 # Environment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
 Each map tries to represent a scenario of the future.<br /><br />
-The camera of the games will be isometric and each player will be seeing all the map and units from his side. When change turn the camera will rotated to the view of the other player so he can see all the map.
+The camera of the games will be isometric and each player will be seeing all the map and units from his side. When change turn the camera will rotated to the view of the other player so he can see all the map.<br /><br />
 
 # Units
 There are 4 types of unit (for now).
