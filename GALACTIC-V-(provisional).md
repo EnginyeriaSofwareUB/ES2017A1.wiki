@@ -1,17 +1,17 @@
 # Introduction
-Galactic V is a turn based local multiplayer game. 
+Galactic V is a turn based local multiplayer game. <br />
 Each team starts with 5 units and the goal is to destroy all the enemy units. The theme of the game, is a military future with weapons, lasers...
 
 
 # Mechanics
-Each turn, the player has a set amount of energy that grows as the turns go on, and that are used when moving a character or attacking/using an ability. Each unit has different costs for each action. The turn ends when you either run out of time or energy. A player can also decide to surrender the game early. 
-At the start each player has to set a minimum number of units on the map which can be only spawn in a certain area on the map and starts with 1 energy that will be growing the next turn until reach 10.
-The player can collect some power-ups to improve their units or this power-ups may have the effect to harming the enemy. Also they have the power, some units, to spawn some walls to protect them. This walls can be destroyed by some units. Every unit has some life, each life is different depending of the unit. 
+Each turn, the player has a set amount of energy that grows as the turns go on, and that are used when moving a character or attacking/using an ability. Each unit has different costs for each action. The turn ends when you either run out of time or energy. A player can also decide to surrender the game early. <br /><br />
+At the start each player has to set a minimum number of units on the map which can be only spawn in a certain area on the map and starts with 1 energy that will be growing the next turn until reach 10.<br /><br />
+The player can collect some power-ups to improve their units or this power-ups may have the effect to harming the enemy. Also they have the power, some units, to spawn some walls to protect them. This walls can be destroyed by some units. Every unit has some life, each life is different depending of the unit. <br /><br />
 
 
 # Environment
-The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. 
-Each map tries to represent a scenario of the future.
+The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
+Each map tries to represent a scenario of the future.<br /><br />
 
 # Units
 There are 4 types of unit (for now).
