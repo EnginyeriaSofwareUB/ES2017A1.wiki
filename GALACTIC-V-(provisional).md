@@ -14,7 +14,7 @@ The game occurs on a randomly decided map from a map pool. Each map is formed by
 Each map tries to represent a scenario of the future.<br /><br />
 The camera of the games will be isometric and each player will be seeing all the map and units from his side. When change turn the camera will rotated to the view of the other player so he can see all the map.<br /><br />
 
-![Map Grid](https://imgur.com/a/TvAV1)
+
 
 # Units
 There are 4 types of unit (for now).
