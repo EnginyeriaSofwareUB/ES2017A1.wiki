@@ -27,5 +27,5 @@ There are 4 types of unit (for now).
 # Interface
 
 Main Menu
-![Main Menu](<a href="http://es.tinypic.com?ref=33tk00y" target="_blank"><img src="http://i66.tinypic.com/33tk00y.png" border="0" alt="Image and video hosting by TinyPic"></a>)
+<a href="http://es.tinypic.com?ref=33tk00y" target="_blank"><img src="http://i66.tinypic.com/33tk00y.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
