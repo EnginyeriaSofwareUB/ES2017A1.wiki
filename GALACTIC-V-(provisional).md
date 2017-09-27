@@ -27,5 +27,14 @@ There are 4 types of unit (for now).
 # Interface
 
 Main Menu
-<a href="http://es.tinypic.com?ref=33tk00y" target="_blank"><img src="http://i66.tinypic.com/33tk00y.png" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://es.tinypic.com?ref=33tk00y" target="_blank"><img src="http://i66.tinypic.com/33tk00y.png" border="0" alt="Main Menu"></a>
+
+Loading Screen
+![](<a href="http://es.tinypic.com?ref=4he9gj" target="_blank"><img src="http://i68.tinypic.com/4he9gj.png" border="0" alt="Loading Screen"></a>)
+
+Options Menu
+![](<a href="http://es.tinypic.com?ref=szd8wz" target="_blank"><img src="http://i63.tinypic.com/szd8wz.png" border="0" alt="Options Menu"></a>)
+
+Ingame Screen
+![](<a href="http://es.tinypic.com?ref=294m4hg" target="_blank"><img src="http://i67.tinypic.com/294m4hg.png" border="0" alt="Ingame Screen"></a>)
 
