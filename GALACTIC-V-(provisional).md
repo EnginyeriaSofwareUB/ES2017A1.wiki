@@ -25,7 +25,7 @@ Here you can see a diagram of how a turn will develop during the game:
 # Controls/How to play
 
 * Camera Movement
- * * adfasdf
+    *fdsa
    
 
 # Environment
