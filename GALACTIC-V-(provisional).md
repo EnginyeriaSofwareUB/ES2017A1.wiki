@@ -18,7 +18,7 @@ To win, the player has to kill all the enemy units. <br /><br />
 
 Here you can see a diagram of how a turn will develop during the game:
 
-** Turn Diagram **
+**Turn Diagram**
 ![Turn](https://i.imgur.com/pK5NZFj.png)
 
 # Controls/How to play
@@ -68,5 +68,5 @@ We have 6 screens:
 **Ingame Screen**
 <a href="http://es.tinypic.com?ref=294m4hg" target="_blank"><img src="http://i67.tinypic.com/294m4hg.png" border="0" alt="Ingame Screen"></a>
 
-** Game Screen **
-![Game Screen](https://imgur.com/a/HVJtV)
+**Game Screen**
+![Game Screen](https://i.imgur.com/pvTVeBG.jpg)
