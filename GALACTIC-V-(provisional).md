@@ -22,6 +22,12 @@ Here you can see a diagram of how a turn will develop during the game:
 ![Turn](https://i.imgur.com/pK5NZFj.png)
 
 
+# Controls/How to play
+
+* Camera Movement
+ ** adfasdf
+   
+
 # Environment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
 Each map tries to represent a scenario of the future.<br /><br />
