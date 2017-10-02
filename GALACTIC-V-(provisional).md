@@ -65,8 +65,5 @@ We have 6 screens:
 **Options Menu**
 <a href="http://es.tinypic.com?ref=szd8wz" target="_blank"><img src="http://i63.tinypic.com/szd8wz.png" border="0" alt="Options Menu"></a>
 
-**Ingame Screen**
-<a href="http://es.tinypic.com?ref=294m4hg" target="_blank"><img src="http://i67.tinypic.com/294m4hg.png" border="0" alt="Ingame Screen"></a>
-
 **Game Screen**
 ![Game Screen](https://i.imgur.com/pvTVeBG.jpg)
