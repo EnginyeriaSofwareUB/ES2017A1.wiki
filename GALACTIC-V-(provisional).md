@@ -18,6 +18,9 @@ To win, the player has to kill all the enemy units. <br /><br />
 
 Here you can see a diagram of how a turn will develop during the game:
 
+**Turn**
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/mIGNu"><a href="//imgur.com/mIGNu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 
 # Environment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
