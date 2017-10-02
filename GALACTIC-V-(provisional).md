@@ -28,8 +28,12 @@ Here you can see a diagram of how a turn will develop during the game:
     * The player can move the camera with the keys w,a,s,d to go down, up, right and left.
     * When the mouse is close to the border will move in that direction.
     * Use scroll wheel to zoom out or in.
-* 
-   
+* Unit selection
+    * For selecting one unit the player use the left click to select that unit. 
+* Actions
+    * The key numbres 1-4 will be use to select the action to make. Move, attack, deffend or heal.
+    * When the action is selected they will use the left click to select the cell, enemy or ally to do the action.
+    * To cancel the action use the right clik or the key escape.
 
 # Environment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
