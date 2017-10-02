@@ -2,12 +2,22 @@
 Galactic V is a turn based local multiplayer game. <br />
 Each team starts with 5 units and the goal is to destroy all the enemy units. The theme of the game, is a military future with weapons, lasers...
 
-
 # Mechanics
-At the start each player has to set a minimum number of units on the map which can be only spawn in a certain area on the map and starts with 1 energy that will be growing the next turn until reach 10.<br /><br />
-Each turn, the player has a set amount of energy that grows as the turns go on, and that are used when moving a character or attacking/using an ability. Each unit has different costs for each action. The turn ends when you either run out of time or energy. A player can also decide to surrender the game early. <br /><br />
-The player can collect some power-ups to improve their units or this power-ups may have the effect to harming the enemy. Also they have the power, some units, to spawn some walls to protect them. This walls can be destroyed by some units. Every unit has some life, each life is different depending of the unit. <br /><br />
+The game begins with an empty map (without units). Both must select in the select Screen the types of units they want to spawn. The maximum number of units will be determined by the map. These units will spawn randomly within their base, which will be a small area around a HQ building. 
+Each player starts with 1 energy out of maximum. Each turn this energy will increase by 1 giving the player more actions during their turn. Will be increasing until reaches the maximum.<br /><br />
+Each unit has different costs for each action. The turn ends when you either run out of time or energy. A player can also decide to surrender the game early. The time will be set 1-2 minutes so the players can think strategies and carry them out. <br /><br />
+The player can collect some power-ups. This power-ups can effect alies or enemies. We have different effects so when they spawn in the map, the player will know which one is. This effect will be chosen randomly once it appears. When one of the players takes it, it will apply its effect and disappear. Some of their effect will be as follow: <br /><br />
+
+* Heal all units
+* Spawn a new random unit
+* Damage all enemies
+* Create a new cover.
+* ...
+
 To win, the player has to kill all the enemy units. <br /><br />
+
+Here you can see a diagram of how a turn will develop during the game:
+
 
 # Environment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
