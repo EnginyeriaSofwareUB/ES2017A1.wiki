@@ -18,9 +18,8 @@ To win, the player has to kill all the enemy units. <br /><br />
 
 Here you can see a diagram of how a turn will develop during the game:
 
-**Turn Diagram**
+** Turn Diagram **
 ![Turn](https://i.imgur.com/pK5NZFj.png)
-
 
 # Controls/How to play
 
@@ -35,12 +34,10 @@ Here you can see a diagram of how a turn will develop during the game:
     * When the action is selected they will use the left click to select the cell, enemy or ally to do the action.
     * To cancel the action use the right clik or the key escape.
 
-# Environment
+# Map & Enviorment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
-Each map tries to represent a scenario of the future.<br /><br />
-The camera of the games will be isometric and each player will be seeing all the map and units from his side. When change turn the camera will rotated to the view of the other player so he can see all the map.<br /><br />
-
-
+Each map tries to represent a scenario of the future. The camera will show a small section of the map. This section can be zoomed. Currently, the camera is fixed and centred and the map is rotated a little bit to deliver 3D feeling, except it's actually 2D.<br /><br />
+An object, cover for example, can be only placed in a empty cell and can be destroyed by enemy units if it was created by ally units and by both if it was a map cover. Also a cover can be full or a half protection. If it's full, there will be a 100% chance of hitting it and protecting the unit. If it's half, there will be a 50-50% chance of hitting either the unit or the cover.
 
 # Units
 There are 4 types of unit (for now).
@@ -49,8 +46,15 @@ There are 4 types of unit (for now).
 * Melee attacker: Medium health, high movement, hight attack unit. It's special ability is not yet defined.
 * Ranged attacker: Low-medium health, medium movement, medium attack unit. It's special ability is not yet defined.
 
-
 # Interface
+
+We have 6 screens:
+* Main menu
+* Options Menu
+* Credits
+* Unit & Map Selection
+* Loading Screen
+* Game 
 
 **Main Menu**
 <a href="http://es.tinypic.com?ref=33tk00y" target="_blank"><img src="http://i66.tinypic.com/33tk00y.png" border="0" alt="Main Menu"></a>
@@ -64,3 +68,5 @@ There are 4 types of unit (for now).
 **Ingame Screen**
 <a href="http://es.tinypic.com?ref=294m4hg" target="_blank"><img src="http://i67.tinypic.com/294m4hg.png" border="0" alt="Ingame Screen"></a>
 
+** Game Screen **
+![Game Screen](https://imgur.com/a/HVJtV)
