@@ -18,6 +18,7 @@ To win, the player has to kill all the enemy units. <br /><br />
 
 Here you can see a diagram of how a turn will develop during the game:
 
+**Turn Diagram**
 ![Turn](https://i.imgur.com/pK5NZFj.png)
 
 
