@@ -39,13 +39,14 @@ The game occurs on a randomly decided map from a map pool. Each map is formed by
 Each map tries to represent a scenario of the future. The camera will show a small section of the map. This section can be zoomed. Currently, the camera is fixed and centred and the map is rotated a little bit to deliver 3D feeling, except it's actually 2D.<br /><br />
 An object, cover for example, can be only placed in a empty cell and can be destroyed by enemy units if it was created by ally units and by both if it was a map cover. Also a cover can be full or a half protection. If it's full, there will be a 100% chance of hitting it and protecting the unit. If it's half, there will be a 50-50% chance of hitting either the unit or the cover.
 
-# Units
+# Units & Abilites
 There are 4 types of unit (for now).
-* Defender: High health, low movement, low attack unit. It's special ability is to deploy barriers that will protect its teammates.
+* Defender: High health, low movement, low attack unit. It's special ability is to deploy barriers that will protect its teammates. It has the ability of creating new covers.
 * Healer: Low health, medium momevent, low attack unit. It's special ability is to heal its teammates.
-* Melee attacker: Medium health, high movement, hight attack unit. It's special ability is not yet defined.
-* Ranged attacker: Low-medium health, medium movement, medium attack unit. It's special ability is not yet defined.
+* Melee attacker: Medium health, high movement, hight attack unit. It's special ability is to attack several units in a larger range.
+* Ranged attacker: Low-medium health, medium movement, medium attack unit. It's special ability it's an attack that pierce all units in the same line.
 
+If a player choses to put a unit in defense mode, this unit can no longer perform any other action.
 # Interface
 
 We have 6 screens:
