@@ -4,10 +4,10 @@ Each team starts with 5 units and the goal is to destroy all the enemy units. Th
 
 
 # Mechanics
-Each turn, the player has a set amount of energy that grows as the turns go on, and that are used when moving a character or attacking/using an ability. Each unit has different costs for each action. The turn ends when you either run out of time or energy. A player can also decide to surrender the game early. <br /><br />
 At the start each player has to set a minimum number of units on the map which can be only spawn in a certain area on the map and starts with 1 energy that will be growing the next turn until reach 10.<br /><br />
+Each turn, the player has a set amount of energy that grows as the turns go on, and that are used when moving a character or attacking/using an ability. Each unit has different costs for each action. The turn ends when you either run out of time or energy. A player can also decide to surrender the game early. <br /><br />
 The player can collect some power-ups to improve their units or this power-ups may have the effect to harming the enemy. Also they have the power, some units, to spawn some walls to protect them. This walls can be destroyed by some units. Every unit has some life, each life is different depending of the unit. <br /><br />
-
+To win, the player has to kill all the enemy units. <br /><br />
 
 # Environment
 The game occurs on a randomly decided map from a map pool. Each map is formed by a grid with cells where a unit can be moved or where's a object, wall or a map obstacle. The map has one initial zone to spawn the inital units at the start of the game. <br /><br />
