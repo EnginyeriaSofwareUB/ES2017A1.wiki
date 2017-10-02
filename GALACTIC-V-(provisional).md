@@ -25,7 +25,10 @@ Here you can see a diagram of how a turn will develop during the game:
 # Controls/How to play
 
 * Camera Movement
-    *fdsa
+    * The player can move the camera with the keys w,a,s,d to go down, up, right and left.
+    * When the mouse is close to the border will move in that direction.
+    * Use scroll wheel to zoom out or in.
+* 
    
 
 # Environment
