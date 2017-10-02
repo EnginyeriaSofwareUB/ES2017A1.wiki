@@ -18,8 +18,7 @@ To win, the player has to kill all the enemy units. <br /><br />
 
 Here you can see a diagram of how a turn will develop during the game:
 
-**Turn**
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/mIGNu"><a href="//imgur.com/mIGNu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Turn](https://i.imgur.com/pK5NZFj.png)
 
 
 # Environment
