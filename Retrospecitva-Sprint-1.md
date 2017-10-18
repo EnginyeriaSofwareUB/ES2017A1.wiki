@@ -3,6 +3,8 @@ En aquest enllaç es troben els fitxers de la avaluació del sprint:
 
 https://drive.google.com/drive/folders/0B1nNCUK1t_nYcnpfNWJPWjNWcFU
 
+![](https://files.slack.com/files-pri/T72JQGQUV-F7KKTDSPK/image.png)
+
 # Retrospeciva
 Hem realitzat totes les tasques sense cap problema abans del final del sprint. Degut a una sobreestimació del temps, hem acabat abans del que habiem planejat.
 
