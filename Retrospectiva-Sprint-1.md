@@ -5,7 +5,7 @@ https://drive.google.com/drive/folders/0B1nNCUK1t_nYcnpfNWJPWjNWcFU
 
 ![](https://i.imgur.com/r5q51jx.png)
 
-# Retrospeciva
+# Retrospectiva
 Hem realitzat totes les tasques sense cap problema abans del final del sprint. Degut a una sobreestimació del temps, hem acabat abans del que habiem planejat.
 
 Per al proxim sprint, considerarem més tasques.
