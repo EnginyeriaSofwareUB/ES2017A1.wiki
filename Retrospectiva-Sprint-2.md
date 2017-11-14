@@ -13,5 +13,8 @@ Aquest es el nostre gràfic procedent del sprint realitzat:
 
 # Retrospectiva
 
-En aquest sprint hem tingut el problema de que al ser més de dues setmanes hem hagut de calcular les tasques per un periode més llarg. També hem tingut el problema de que hi havia setmana d'examens en la qual molts no han realitzat tasque provocant alguna parada en alguna tasca.
+En aquest sprint hem tingut el problema de que al ser més de dues setmanes hem hagut de calcular les tasques per un periode més llarg. 
+També hem tingut el problema de que hi havia setmana d'examens en la qual molts no han realitzat tasque provocant alguna parada en alguna tasca.
 Hem millorat els temps d'asignació a les tasques en comparació a l'anterior igual que el nombre de tasques per tal d'evitar que ens quedem sense.
+Respecte a les tasques podriem acabar de millorar els temps ja que és una mica dificil acabar de concretar el temps exacte per a cada tasca. 
+També cal millorar una mica l'actualització del Kanban per estar al dia de les tasques que s'estan realitzant i els commits. 
