@@ -3,6 +3,15 @@ En aquest enllaç es troben els fitxers de la avaluació del sprint:
 
 https://drive.google.com/drive/folders/0B1nNCUK1t_nYcnpfNWJPWjNWcFU
 
-![]()
+Aquest altre enllaç es troba l'excel amb els sprints, incloent l'sprint 2 i el backlog:
+
+https://drive.google.com/file/d/0B1nNCUK1t_nYM1JMcHBOS01BZ00/view?usp=sharing
+
+Aquest es el nostre gràfic procedent del sprint realitzat:
+
+![](https://i.imgur.com/NOQXB3H.png)
 
 # Retrospectiva
+
+En aquest sprint hem tingut el problema de que al ser més de dues setmanes hem hagut de calcular les tasques per un periode més llarg. També hem tingut el problema de que hi havia setmana d'examens en la qual molts no han realitzat tasque provocant alguna parada en alguna tasca.
+Hem millorat els temps d'asignació a les tasques en comparació a l'anterior igual que el nombre de tasques per tal d'evitar que ens quedem sense.
