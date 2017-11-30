@@ -1,4 +1,4 @@
-![](https://imgur.com/qQBc04I)
+![](https://i.imgur.com/qQBc04I.png)
 
 -Hores mes raonables. Hem millorat a la assignacio hores
 
