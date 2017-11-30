@@ -1,3 +1,5 @@
+![](https://imgur.com/qQBc04I)
+
 -Hores mes raonables. Hem millorat a la assignacio hores
 
 -Deixem tasques per fer 
