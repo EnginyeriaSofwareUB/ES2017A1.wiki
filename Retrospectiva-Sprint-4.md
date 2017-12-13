@@ -8,7 +8,7 @@ Aquest es el nostre gràfic procedent del _sprint_ realitzat:
 
 # Retrospectiva
 
-Aquest quart _sprint_ ha estat el primer en el qual l’esforç pendent ha anat disminuint de manera pràcticament constant amb el pas dels dies. Els valors diaris d’aquest indicador sempre han estat per sota del _burndown_ ideal.
+Aquest quart _sprint_ ha estat el primer en el qual l’esforç pendent ha anat disminuint de manera pràcticament constant amb el pas dels dies. Els valors diaris d’aquest indicador sempre han estat per sota del _burndown_ ideal. De totes maneres, viem com en la recta final, entre els dies 10 i 13, hem "apretat" més.
 
 Aquesta situació esmentada té com a principal condicionant el pont de cinc dies del que hem gaudit. La gestió del nostre temps ha sigut més adequada gràcies a les jornades laborals i universitàries que “ens hem estalviat” amb el pont. Cal indicar, però, que la realització de les tasques d’aquest projecte s’ha mantingut força constant durant els 14 dies de l’_sprint_ i no s’observa cap pic de treball en els dies del pont. Per tant, és possible que els membres de l’equip hàgim anat “aplaçant” altres tasques externes al projecte per fer-les al pont i que, en canvi, la dedicació a l’_sprint_ hagi estat constant i amb una proporció semblant tots els dies.
 
