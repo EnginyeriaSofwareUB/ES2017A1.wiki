@@ -1,7 +1,7 @@
 # Gràfiques i valoracions del sprint 4
 En aquest enllaç es troba l'excel amb els _sprints_, incloent l'_sprint_ 4 i el _backlog_:
 
-https://drive.google.com/file/d/0B1nNCUK1t_nYM1JMcHBOS01BZ00/view?usp=sharing
+https://drive.google.com/open?id=1x9OALmUUZZ9Lc374UmRnR8_RCq6DS-myWzs5aYScg4A
 
 Aquest es el nostre gràfic procedent del _sprint_ realitzat:
 ![](https://i.imgur.com/dhDpqyB.png)
