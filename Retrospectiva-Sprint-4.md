@@ -4,7 +4,6 @@ En aquest enllaç es troba l'excel amb els _sprints_, incloent l'_sprint_ 4 i el
 https://drive.google.com/file/d/0B1nNCUK1t_nYM1JMcHBOS01BZ00/view?usp=sharing
 
 Aquest es el nostre gràfic procedent del _sprint_ realitzat:
-
 ![](https://imgur.com/dhDpqyB)
 
 # Retrospectiva
